@@ -5,10 +5,6 @@ Pipeline for identifying and annotating genes near transposon insertion sites  i
 - Python 3.8+
 - pandas, numpy, scipy, requests
 
-## Usage
-```bash
-python annotate_insertions.py
-
 ## Input
 BLAST results: result_cs_after.txt, result_cs_before.txt
 
