@@ -9,12 +9,12 @@ Pipeline for identifying and annotating genes near transposon insertion sites  i
 ```bash
 python annotate_insertions.py
 
-##Input
+## Input
 BLAST results: result_cs_after.txt, result_cs_before.txt
 
 GTF annotation: dmel-all-r6.63.gtf
 
-##Output
+## Output
 cs_genes_inside_annotated.csv
 
 cs_genes_outside_annotated.csv
